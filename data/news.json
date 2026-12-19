@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:08:47.769Z",
+  "updatedAt": "2026-12-19T23:54:51.881Z",
   "countries": {
     "uae": {
       "tax": [
@@ -40,13 +40,6 @@
         }
       ],
       "finance": [
-        {
-          "title": "Dubai Islamic Bank shareholders approve proposed acquisition of Emirates Islamic Bank",
-          "link": "https://www.khaleejtimes.com/kt-engage/dubai-islamic-bank-shareholders-approve-proposed-acquisition-of-emirates-islamic-bank-2",
-          "source": "Khaleej Times",
-          "date": "2026-12-19T16:22:43.000Z",
-          "summary": ""
-        },
         {
           "title": "'Should I invest in a studio or a one-bedroom property unit in Dubai?'",
           "link": "https://www.thenationalnews.com/business/money/2026/12/18/dubai-property-buy-studio-one-bedroom/",
@@ -108,6 +101,13 @@
           "link": "https://www.thenationalnews.comhttps://www.thenationalnews.com/business/uae-central-bank-makes-ruling-on-emirati-and-expat-mortgage-cap-1.301832",
           "source": "The National",
           "date": "2013-03-28T00:00:00.000Z",
+          "summary": ""
+        },
+        {
+          "title": "Business confidence improves in Abu Dhabi",
+          "link": "https://www.thenationalnews.comhttps://www.thenationalnews.com/business/business-confidence-improves-in-abu-dhabi-1.458889",
+          "source": "The National",
+          "date": "2013-03-26T00:00:00.000Z",
           "summary": ""
         }
       ]
@@ -176,7 +176,7 @@
           "title": "Oman inflation hits 2.5% in November",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdEgyNVM4aUVuNEJXZlhNSWlZVERwekU1Slk3cl84dElpckZJX2lUM3NkRmE5MTE4OHlrUmpLRllHbmNMMzF2U3hPR0sxRHJNSG1uemJYMXNxVjJwYVhlMXdPZnVNNzI1T2NEVmlNU2hnTE1OUF9RdUJGREpNVG9SV1JTbkVUV19YY2RTM0hrRjQ5OXZVVm82SjJlSdIBWkFVX3lxTE5uRVhxUThuSDYtVTl1MzB4X0ZSRjJqNWFEcEdLUmJ4bUZaZHJlZVhfTzM2QWRzTHJ5MVc4anpJQkkwSmhESzVpa05oMmJGM1dObThMc2FiLUdjUQ?oc=5",
           "source": "Oman Observer",
-          "date": "2026-12-19T16:32:09.000Z",
+          "date": "2026-12-19T16:52:30.000Z",
           "summary": ""
         },
         {
@@ -198,13 +198,6 @@
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRG9GZWlIYjZqWmoxVmVJbVZzMmVuMGZTNmdaamVYdVAwMHRhSFpmNGs2NEEzUkc0VjlGb0lNWlhxVDljQjlRLTJycFR1UDRZREU1aE4tSlVFWEtNUHVKMzc0cEx2Z3hVOVlqQl9hN2tDLVdyRTN3bGFvdTRhZWlxWWhJb3RsdXN6VE1zN3JJVGNlVzdHTlpZMW5qS1RweEx1UFMtQ2dlSWs?oc=5",
           "source": "Muscat Daily",
           "date": "2026-12-19T14:34:42.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Inflation Rate in Sultanate of Oman Rises to 2.5% in November",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZNGFwZlRTX1lNR3d0LVhCdjV1UURXV25zTGdWY2hmbDJ5aWJtT3U1dERWN3dmaHZVS1JzbDA4UzR2eUZ6bHZUVTBpSnhBMTA?oc=5",
-          "source": "وكالة سبأ",
-          "date": "2026-12-19T14:28:40.000Z",
           "summary": ""
         },
         {
@@ -240,6 +233,13 @@
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObkJrb05JMEo2ZWhucDM4N2NQOWQ2TVE5T2U2ZnFxZ21LclRyZkdidUE2ZjBTY1ROVzd4R19Wb3h1VVRHSVExVHhVLWFXakNPYlA3eGdGZGl1NU9sQktDUUNUd3RNZmc5ZzFLUURaUEhJV2g2cEV3WlFZbjlMdmN4aFJDMC0tVHA3MkNKSGxHY2RlV2dzY0FSOG10N08wLTFYdG9ELXBsV1BpQk1wQjNKRzNn0gFaQVVfeXFMTzk4TUg0WmYzb2hBMlFFMFZPaDJGMDNnUnNnOFc0Qlduakxyckp0MEt4czB6X1hhZ3NPQlh3SGtoazR6VVVRUnB1NkhNRG5PNjFmZW8yQURFZndR?oc=5",
           "source": "Oman Observer",
           "date": "2026-12-19T11:08:11.000Z",
+          "summary": ""
+        },
+        {
+          "title": "Oman's investment fund capital surges 44.4% to OMR 1.51 billion",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWHh6eXAzZ3p2bnhNV0s0NUFwNllYWllkT0x6RjFoSzhmOVkzX0dMazBIVDhpLUFSNWJkenh4bEZkQ0drTFFrSTRmSFVITkpBaFBBOVdjbk5LU3FSRGdfTkUxM3BVMWtia0drLUZZWmhxSzBEOGFIZU5GWVZxZVlxLXNfc3QxVjB4Q3JoanRtblN0eHpVcUJMQmdXZDhDZjQ?oc=5",
+          "source": "Times of Oman",
+          "date": "2026-12-19T10:58:00.000Z",
           "summary": ""
         }
       ]
