@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:29:55.774Z",
+  "updatedAt": "2026-12-20T19:22:40.672Z",
   "countries": {
     "uae": {
       "tax": [
@@ -41,10 +41,17 @@
       ],
       "finance": [
         {
-          "title": "Adnoc expands supplier financing programme to support UAE’s industrial growth",
-          "link": "https://www.khaleejtimes.com/business/uae-adnoc-expand-supplier-financing-programme-support-sme",
+          "title": "National Bank of Egypt gets nod to start UAE operations after Banq Misr branch takeover",
+          "link": "https://www.khaleejtimes.com/business/national-bank-of-egypt-gets-nod-to-start-uae-operations-after-banq-misr-branch-takeover",
           "source": "Khaleej Times",
-          "date": "2026-12-20T09:13:24.000Z",
+          "date": "2026-12-20T16:59:55.000Z",
+          "summary": ""
+        },
+        {
+          "title": "Financing complete for $500m seawater desalination plant in Sharjah",
+          "link": "https://www.thenationalnews.com/business/energy/2026/12/20/financing-complete-for-500m-seawater-desalination-plant-in-sharjah/",
+          "source": "The National",
+          "date": "2026-12-20T13:32:51.000Z",
           "summary": ""
         },
         {
@@ -53,62 +60,6 @@
           "source": "The National",
           "date": "2026-12-18T17:47:00.000Z",
           "summary": ""
-        },
-        {
-          "title": "‎Etisalat signs $85 M deal for 25% of Iraq’s iQ",
-          "link": "https://www.argaam.com/en/article/articledetail/id/1960944",
-          "source": "Argaam",
-          "date": "2026-12-14T16:13:00.000Z",
-          "summary": "‎<p class=\"ckeCaption\" ><img src=\"https://argaamplus.s3.amazonaws.com/a10831dd-58c2-4a3f-8781-61ab501f0c28.png\" ></p> <p class=\"ckeCaption\" >The UAE telecoms group agreed to buy a 25% stake in Iraq’s iQ Group for an upfr"
-        },
-        {
-          "title": "‎Moody’s sees Abu Dhabi’s real GDP up 9.4% in 2027",
-          "link": "https://www.argaam.com/en/article/articledetail/id/1960931",
-          "source": "Argaam",
-          "date": "2026-12-14T15:48:00.000Z",
-          "summary": "‎<p class=\"ckeCaption\" ><span ><span ><img src=\"https://argaamplus.s3.amazonaws.com/5ba95590-091c-41cc-ac67-c8a86a9da5c4.png\" ></span></span>Moody’s expects Abu Dhabi’s real GDP to grow 9.4% in 2027 as oil output recover"
-        },
-        {
-          "title": "‎Moody's expects UAE GDP to grow 8.1% in 2027",
-          "link": "https://www.argaam.com/en/article/articledetail/id/1960908",
-          "source": "Argaam",
-          "date": "2026-12-14T15:16:00.000Z",
-          "summary": "‎<p class=\"ckeCaption\" ><span ><span class=\"ckeCaption\" ><img src=\"https://argaamplus.s3.amazonaws.com/ce0c8c9e-dfb8-425f-afb5-04763625b5b8.png\" ></span></span>Moody’s expects the UAE’s real GDP to grow 8.1% in 2027 as o"
-        },
-        {
-          "title": "‎OPEC set to announce member output quotas for 2027",
-          "link": "https://www.argaam.com/en/article/articledetail/id/1954404",
-          "source": "Argaam",
-          "date": "2026-11-16T19:02:00.000Z",
-          "summary": "‎<p ><img src=\"https://argaamplus.s3.amazonaws.com/95f8b5ab-c27c-4b67-8bda-675a6e391658.png\" ></p> <p class=\"ckeCaption\" >Logo of<span >OPEC</span></p> <hr> <p >The Organization of the Petroleum Exporting Countries (OPEC"
-        },
-        {
-          "title": "‎Al Ansari 9M earnings drop 24% to AED 231.1M",
-          "link": "https://www.argaam.com/en/financial-reports/company-report/15618/2026/72?preview=true",
-          "source": "Argaam",
-          "date": "2026-11-15T10:37:00.000Z",
-          "summary": "‎"
-        },
-        {
-          "title": "‎Fitch affirms UAE at 'AA-' with stable outlook",
-          "link": "https://www.argaam.com/en/article/articledetail/id/1953842",
-          "source": "Argaam",
-          "date": "2026-11-14T09:44:00.000Z",
-          "summary": "‎<p class=\"ckeCaption\" ><img src=\"https://argaamplus.s3.amazonaws.com/ab60697f-a6cd-480b-8a98-d978072bf7fc.png\" ></p> <p class=\"ckeCaption\" >Fitch affirms UAE at 'AA-' with stable outlook, underpinned by Abu Dhabi's stro"
-        },
-        {
-          "title": "‎US drilling rig count unchanged: Baker Hughes",
-          "link": "https://www.argaam.com/en/reports/rigcountssummary/63471?preview=true",
-          "source": "Argaam",
-          "date": "2026-11-13T20:45:00.000Z",
-          "summary": "‎"
-        },
-        {
-          "title": "‎IEA sees oil market surplus as Middle East exports recover",
-          "link": "https://www.argaam.com/en/article/articledetail/id/1953584",
-          "source": "Argaam",
-          "date": "2026-11-13T12:50:00.000Z",
-          "summary": "‎<p class=\"ckeCaption\"><img src=\"https://argaamplus.s3.amazonaws.com/5e89ce7b-2fe4-4e1e-babd-3b9a0527ace0.png\" ></p> <p class=\"ckeCaption\" >Logo of International Energy Agency (IEA)</p> <hr> <p >The global oil market is "
         }
       ]
     },
@@ -146,7 +97,7 @@
           "title": "Oman's e-invoicing transition gains momentum as survey highlights priorities for 2027 rollout",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQmp5MGtQeG9FV2FRWWdXQ0piellXUEJWdmdGWm5NTkJMQ09FaXdEWGVWUDhRN0xDLTJfNXZTb2w3R1FQcmdVWE1qSVNJU0stdDFSVDByWHM0eVBNeThmeFNTbThCTkpzNWZielU1T3JoX2o2clNMaDJrM3FfS3JXdDhGWTJmNXJQR093OXJDWllSTjhWdXczTFBSbElFSHRzX3ZsX2RaNUZhdzdfYUNZRFVINUVNZkZjQUtOS0w4RmRMdm96Y2JFY2NDcw?oc=5",
           "source": "Times of Oman",
-          "date": "2026-11-25T09:48:00.000Z",
+          "date": "2026-11-25T08:00:00.000Z",
           "summary": ""
         },
         {
