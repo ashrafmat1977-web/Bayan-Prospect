@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T10:23:45.944Z",
+  "updatedAt": "2026-12-22T19:24:50.760Z",
   "countries": {
     "uae": {
       "tax": [
@@ -41,17 +41,31 @@
       ],
       "finance": [
         {
+          "title": "UAE real estate shifts focus to asset value as property market grows",
+          "link": "https://www.khaleejtimes.com/business/uae-real-estate-shifts-focus-to-asset-value-as-property-market-grows",
+          "source": "Khaleej Times",
+          "date": "2026-12-22T17:40:43.000Z",
+          "summary": ""
+        },
+        {
+          "title": "‘Mintply Edu’ aims to cultivate the next generation of Emirati investors",
+          "link": "https://www.khaleejtimes.com/business/uae-pushes-financial-literacy-to-build-next-generation-of-investors",
+          "source": "Khaleej Times",
+          "date": "2026-12-22T17:31:29.000Z",
+          "summary": ""
+        },
+        {
+          "title": "New UAE company regulations to offer ‘significant’ simplification for businesses",
+          "link": "https://www.thenationalnews.com/business/economy/2026/12/22/new-uae-company-regulations-to-offer-significant-simplification-for-businesses/",
+          "source": "The National",
+          "date": "2026-12-22T13:23:39.000Z",
+          "summary": ""
+        },
+        {
           "title": "Abu Dhabi's Adia becomes lead investor in $1bn China-focused fund",
           "link": "https://www.thenationalnews.com/business/2026/12/22/abu-dhabis-adia-becomes-lead-investor-in-1bn-china-focused-fund/",
           "source": "The National",
           "date": "2026-12-22T09:43:44.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Dubai gold prices drop to its lowest in three weeks as investors weigh on US data",
-          "link": "https://www.khaleejtimes.com/business/markets/dubai-gold-rate-dec-22-2026-prices-drop-lowest-3-weeks",
-          "source": "Khaleej Times",
-          "date": "2026-12-22T05:48:07.000Z",
           "summary": ""
         },
         {
@@ -69,45 +83,31 @@
           "summary": "restored"
         },
         {
-          "title": "Financing complete for $500m seawater desalination plant in Sharjah",
-          "link": "https://www.thenationalnews.com/business/energy/2026/12/20/financing-complete-for-500m-seawater-desalination-plant-in-sharjah/",
+          "title": "UAE small businesses hit by HSBC lending review",
+          "link": "https://www.thenationalnews.com/business/uae-small-businesses-hit-by-hsbc-lending-review-1.658672",
           "source": "The National",
-          "date": "2026-12-20T13:32:51.000Z",
+          "date": "2013-06-27T00:00:00.000Z",
           "summary": ""
         },
         {
-          "title": "UAE companies cement foothold in Brazil",
-          "link": "https://www.thenationalnews.comhttps://www.thenationalnews.com/business/uae-companies-cement-foothold-in-brazil-1.294010",
+          "title": "Saudi Arabia's working week change widens UAE trade window",
+          "link": "https://www.thenationalnews.com/business/saudi-arabia-s-working-week-change-widens-uae-trade-window-1.599407",
           "source": "The National",
-          "date": "2013-06-10T00:00:00.000Z",
+          "date": "2013-06-25T00:00:00.000Z",
           "summary": ""
         },
         {
-          "title": "Abu Dhabi and Dubai stock markets continue strong performance",
-          "link": "https://www.thenationalnews.comhttps://www.thenationalnews.com/business/markets/abu-dhabi-and-dubai-stock-markets-continue-strong-performance-1.292695",
+          "title": "Rupee decline sparks property boom from UAE expats",
+          "link": "https://www.thenationalnews.comhttps://www.thenationalnews.com/business/rupee-decline-sparks-property-boom-from-uae-expats-1.459176",
           "source": "The National",
-          "date": "2013-06-10T00:00:00.000Z",
+          "date": "2013-06-23T00:00:00.000Z",
           "summary": ""
         },
         {
-          "title": "Dubai property recovery picks up as Emaar starts projects",
-          "link": "https://www.thenationalnews.comhttps://www.thenationalnews.com/business/property/dubai-property-recovery-picks-up-as-emaar-starts-projects-1.294455",
+          "title": "Three more bridges for Abu Dhabi’s financial free zone",
+          "link": "https://www.thenationalnews.comhttps://www.thenationalnews.com/business/three-more-bridges-for-abu-dhabis-financial-free-zone-1.312304",
           "source": "The National",
-          "date": "2013-06-10T00:00:00.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Abu Dhabi issues more business licences",
-          "link": "https://www.thenationalnews.com/business/abu-dhabi-issues-more-business-licences-1.649150",
-          "source": "The National",
-          "date": "2013-06-09T00:00:00.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Window closes on UAE bond market",
-          "link": "https://www.thenationalnews.comhttps://www.thenationalnews.com/business/window-closes-on-uae-bond-market-1.312255",
-          "source": "The National",
-          "date": "2013-06-07T00:00:00.000Z",
+          "date": "2013-06-20T00:00:00.000Z",
           "summary": ""
         }
       ]
@@ -173,6 +173,27 @@
       ],
       "finance": [
         {
+          "title": "Oman, Pakistan commit to stronger trade and investment ties",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ0ZHTWdpQ1pVTTlScWZManNidGNXSzRIWlhUendFSW5DNzhPaTRtbGxEVEhYOG81R2RWRldJYU9FSEpBZUZfa0Y0OWZZVV85WXRjVEc3eTVnWGxEVElnVS1EMHNDa2Jid0FyYkV5eGRWblppM1BpMW94WlRsTnVUb2d3eE5FTzl4akpMVU5uZjJMYjNNNVpOOXFvbXNJUFU?oc=5",
+          "source": "Muscat Daily",
+          "date": "2026-12-22T19:15:01.000Z",
+          "summary": ""
+        },
+        {
+          "title": "Oman-Japan investment fund proposed at Muscat energy forum",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd014YTdzMkZ3VlhtQ0tzLUhBUFpkQVJPZXd3UDF2QXUzRnFTUnhCUXdiYjhfUW9LNEp5dEltQ3UzZkRjdjFkcXpNQm9hcndYOGhNeV9Na1dxcW1URXVlRVNmZkVTOEw0NkVoejFKZFl1ci1NSG1UaUtnakNjSWpQa2pxN3pKb1ZBdUx6ejV2cV9KVUVlSEd1bW50UWFmRGJrdEpoa21fMzRzTE5EZGtYM05Rek1QSEpJdFHSAVpBVV95cUxOY3BwOVFUUUZEZUdjOWs4QzhwRW9lVWJxOXItM19vTlowT3p5U3BWVldGZnZyZllibjlXVkNrUF85dExDXzBCLW1WcllsbHdPQ1RRbG1JZWZtdWc?oc=5",
+          "source": "Oman Observer",
+          "date": "2026-12-22T15:44:30.000Z",
+          "summary": ""
+        },
+        {
+          "title": "Oman and Pakistan Affirm Enhanced Trade, Investment, Maritime Connectivity and Logistics Cooperation",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoZ3lxRThkY2x6YWluWEtqaWtOOF9oV3F1WmFfLTRHMTJlU2ZUWDdnQlVRLU01aThzYlFqVjF0TnlJbTd4U29sTXBpVlE0dU52eWd0NU9NTk91dzQ1ekE?oc=5",
+          "source": "وكالة الأنباء العمانية (العمانية)",
+          "date": "2026-12-22T14:03:45.000Z",
+          "summary": ""
+        },
+        {
           "title": "Oman, Pakistan sign 15 agreements to boost trade, transport and investment ties",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTGRyQlFwLVRjQ05paDZnckJQMGc4d2VlVkEzNU1MMk9kWVlGRDZQbWV0ZHJrTHhQMXdRcUw5ZDlSQ2VkeUhqUl9tcUZfTlBDSExvc2ZhTU5kLXFlQ2s0MFc5NGJRaFNwc1Z6TW96QXNCOUF3TkpiU3JCdGlPUWxPNTFTakZzZWI5cm5IaTFQVGl4VXdUWjJYempvNFJLaTRQeU1hOFhWdE5mOVlnYnJrbkdMbEl2LUZmQVZNcXFwcnhXdmRZ0gHaAUFVX3lxTE5YYWdYdHFTVzdOV3I3dzdZNWtQbTJta1VhZU8waHdUcUMwb1B5SlNnZC1oZUNNZXFtQlhhbkx6SFY5cjZDWDVCMjRXekNKTktUcXVCb2QzdTRrNUFUYlh5X2IwY00za2Fvc1NFb2xwSlBWQW5kTzBWWGNnUmpiaGFxRDE5YUNFNmhCaEotXzRlVUxUZ1o2NTFMclB6WFBUb2JrSGtNeUtUYTVoSW1kVzVvQURodzNzQ1VQdk5JN095bl84UjMxM2hieVZiOEU2bUVWejdNcDFTQl9B?oc=5",
           "source": "Gulf News",
@@ -180,16 +201,9 @@
           "summary": ""
         },
         {
-          "title": "PM says delegation from Oman to visit Pakistan next month to discuss trade, investment projects",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GYnNXVk5aY250MWI4dUhqZ2Z0UEJfZGw4UjBaNTJYVXdtOEd2Xzd1bFJUQXpET09TQ0Y4NnJqbHpremZSenFjbA?oc=5",
-          "source": "Dawn",
-          "date": "2026-12-22T06:54:36.000Z",
-          "summary": ""
-        },
-        {
           "title": "Blue Planet takes its Global Circular Economy vision to Oman, supporting the Sultanate's Vision 2040",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQazktUHJGak96MFRIQnFmdlpDc1J2VUtyVzd4X2ROWmxIel9mV0J0Tm9reHZmRmpZN0xyNHFQZEQxYXJnb3FXOFg1ZFBRLXl3RTFaNW9jTGJMSWhVMkJra2Q0VHJrVmZaY1J6V2hNeGx3UzYtdTZtRURobGpybFZoRk1XbzU1Uml2R0tkR3ZKbWFIVTByTXNfOEQ1VEg2LUc5Ulp4N3NXMzlISUtIMVIyWjZKMU5PZ29yTDJ4SUE2SHNSa0Q5R0tMaFk3endPX2w2RnlxTEpWUngwSzY5OWwzY3YwQ1pIdUo0T3V3Sw?oc=5",
-          "source": "The Straits Times",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWElQd01nR3oxbDV3X1VULWxlakJYMkR1QWh0SUowQ0d3LTRseVNWSGRwRHpTQXAxVW5ZR1JyT2VVNW1hRldwTnR6T1poN3lHaHpDaTV5SnRjQkk1MmNGa1UzaW5CX0NxMkdqem5QWDVRV3RTRFV1Q2tXUE5jVUFDdXdjUHJ2U3oyWmF1WWEyZEpWa1h5Q0plS2k0VFpnN3llbG9WYl9VdWhaTGtSbXdHakJ3Mmg1VmxPb0dJaVJRRFRibnF0eUxDQ04tV3djRzk5WmZhZHNBejEtOHhyd3BxZzRHRQ?oc=5",
+          "source": "PR Newswire Asia",
           "date": "2026-12-22T06:22:00.000Z",
           "summary": ""
         },
@@ -208,27 +222,6 @@
           "summary": ""
         },
         {
-          "title": "Oman, Pakistan review economic and investment cooperation",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUU02ZjBxVXZjcFBNSXlvc1BnNWQ2c2QwT3hHVHBmY241cmplVTdxSzdFc3hxNE5Hd1VPU1RmR01SR3g3UHJuNzI3QzdpRUJQbFVZOW9RTi1ka0hITWRENEtnS3VlRU45aFktbDcyR1NWa2hsZHM4eG9yZEkxb1EwbmRrNkpaSWJHeGJnT1lxMmE2SE81SmU4WFVDVQ?oc=5",
-          "source": "Times of Oman",
-          "date": "2026-12-20T12:05:00.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Oman-Pakistan ties gain momentum, opening new horizons for trade and investment",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTURXZmJMQlRadVNLdTBkVXJSSTk5dXR1VGdWQTdraTV5NTRoMTZBdUc4UDU1bXk5VkpNOE5LemVCSXBhaU1heHp1SE14UDNlVGR6SURfMFB2ZWxPWmRTXzFTWVFPN1NZMGdYU3V6dDNYcXBFNHlsdDE4YjhrRU95clBrbFp2WHJNRE92aXRPekZ5TnpqeUE0MDdOVjV1LXB1dXdKaG9RYmpZbU56dGNkWjRqWlF0bUZw?oc=5",
-          "source": "Times of Oman",
-          "date": "2026-12-20T11:59:00.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Path To Diversification: Oman Targets $22B In Industry Investment As It Moves Beyond Oil",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObHpPaHo1cmk3ZnRIX0hyWWpFWUxQR0RTTExUNC1YNDhrXzBiVlVlSnlpbF9KQlFpOW11T09RbUlZR05WcnhPUHk4RWtORUx2RVNRenpNY2JPSFRrOEJIVWZKbmdLTnpzcUV2VFJWak9OLTZRcl9rMjhEajRYSVp1WWN0R0VFNmVwWF91d2JsbF9DVmZMNkxfdWdUakM5Qkk0QS1mdGR6b0VkLTNZNjVjSUNDR2FSNHh4NENsSHgwMW1pU1g3Q0NqZ1hwMW4?oc=5",
-          "source": "Forbes Middle East",
-          "date": "2026-12-20T09:02:09.000Z",
-          "summary": ""
-        },
-        {
           "title": "Oman inflation hits 2.5% in November",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdEgyNVM4aUVuNEJXZlhNSWlZVERwekU1Slk3cl84dElpckZJX2lUM3NkRmE5MTE4OHlrUmpLRllHbmNMMzF2U3hPR0sxRHJNSG1uemJYMXNxVjJwYVhlMXdPZnVNNzI1T2NEVmlNU2hnTE1OUF9RdUJGREpNVG9SV1JTbkVUV19YY2RTM0hrRjQ5OXZVVm82SjJlSdIBWkFVX3lxTE5uRVhxUThuSDYtVTl1MzB4X0ZSRjJqNWFEcEdLUmJ4bUZaZHJlZVhfTzM2QWRzTHJ5MVc4anpJQkkwSmhESzVpa05oMmJGM1dObThMc2FiLUdjUQ?oc=5",
           "source": "Oman Observer",
@@ -236,10 +229,17 @@
           "summary": ""
         },
         {
-          "title": "Oman’s Inflation Eases To 2.5% In November Despite Rising Food Prices",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ3lKY2U3SHBxMUFWR3NnTGpxbkt3OFNGc1gyXzFTbjhGQWNYTVlnSl9PSkgxaENaWHl4QXhHT1EweFpwM1M5Uy1XQnN2UzQ5WkRZV0h0b2tlTjEtY3RIM3VsSTQtYlJPN243SURMMktVWlNsY2F0b1NaNmtJamtmc09xZHFib2ZkRVdnMFZEOVQzUU16cTlseFQwLVRmREY5QVF2czM2enJEZXlh?oc=5",
-          "source": "Forbes Middle East",
-          "date": "2026-12-19T13:41:54.000Z",
+          "title": "Oman Investment Authority Attracts British Hedge Fund \"ProMeritum\"",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oRHRyRUVWU2Y3WjVtZHNTSXpMaVpoX0hWTEZzSGJ2aEFrbElHNTR6MVo3Ti1SWGdmXzZkUkFpZUVLLTMxb3BKRTlTRDdTb2RxeTBiWm5BRS1raElEdlE?oc=5",
+          "source": "وكالة الأنباء العمانية (العمانية)",
+          "date": "2026-12-16T11:13:45.000Z",
+          "summary": ""
+        },
+        {
+          "title": "Chinese entities sign deals with Oman in Middle East investment pivot",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdnNGTzNGY0VCazBXcE03NjRsZXpCMXYzM0YyMnpmSXBiQ2hEN2x3Q2VLVnZsNGRJeTdKa1pNa0FrY3p5ZEw0aDc5WWhCRGd5MUs0OTBJaEJOVldyaEM0UWE5Nm5QcE92NTlETnNhT0NxalhLRUh5UDQ3TzhNb2NxaTNfa0JrNkwyS3ZhTEJQUWUydXF0TDhLNXZzOWczc1JmczcxVmlNWkhaM3l5d0pZZUxsU190MUM0TXIwLTAtWnFHZVpraFRvT2dPTFhocnNzcjVzOUQ1Y9IB1wFBVV95cUxQWS1XVG11TGxLX1Zkb0NWNVBSRmt0RFJDVjhZRnA2aFlDQndSU3JuRWFHc0xkcVVBOHY1LU1yWjlGT1Iwd1FDdjN5VVFrNmQ5WURGLVU3WlY0bUVyb2V2Q1RydG12N2hWbEZHb3o0UlZQLTcyamgxdF9SREhMY1V5SE4tUnlEcURERWszN0NmSlBZZTlXMEhhVTZuOUNnSkpsVEpQUGdrb0JOdWVtdGpsS21MRmZLUkJibEdvb3RTdjAxQ2p2aUgwZV9naGEtLXEwRjRuYXFRaw?oc=5",
+          "source": "South China Morning Post",
+          "date": "2026-11-14T08:00:00.000Z",
           "summary": ""
         }
       ]
