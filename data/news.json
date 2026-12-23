@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:27:21.421Z",
+  "updatedAt": "2026-12-23T10:17:01.299Z",
   "countries": {
     "uae": {
       "tax": [
@@ -40,6 +40,20 @@
         }
       ],
       "finance": [
+        {
+          "title": "Saudi Arabia overtakes UAE in business travel despite airspace closures",
+          "link": "https://www.khaleejtimes.com/business/aviation/saudi-arabia-overtakes-uae-business-travel-2026",
+          "source": "Khaleej Times",
+          "date": "2026-12-23T07:04:49.000Z",
+          "summary": ""
+        },
+        {
+          "title": "How Iran war redrew world's energy map in 2026",
+          "link": "https://www.thenationalnews.com/business/energy/2026/12/23/how-iran-war-redrew-worlds-energy-map-in-2026/",
+          "source": "The National",
+          "date": "2026-12-23T03:00:00.000Z",
+          "summary": "The closure of the Strait of Hormuz, the UAE's exit from Opec and a year of attacks on Gulf infrastructure upended oil and gas markets"
+        },
         {
           "title": "New UAE company regulations to offer ‘significant’ simplification for businesses",
           "link": "https://www.thenationalnews.com/business/economy/2026/12/22/new-uae-company-regulations-to-offer-significant-simplification-for-businesses/",
@@ -90,22 +104,8 @@
           "summary": ""
         },
         {
-          "title": "Three more bridges for Abu Dhabi’s financial free zone",
-          "link": "https://www.thenationalnews.comhttps://www.thenationalnews.com/business/three-more-bridges-for-abu-dhabis-financial-free-zone-1.312304",
-          "source": "The National",
-          "date": "2013-06-20T00:00:00.000Z",
-          "summary": ""
-        },
-        {
           "title": "Abu Dhabi's non-oil output expands as economy reduces dependence on crude",
           "link": "https://www.thenationalnews.com/business/abu-dhabi-s-non-oil-output-expands-as-economy-reduces-dependence-on-crude-1.341637",
-          "source": "The National",
-          "date": "2013-06-20T00:00:00.000Z",
-          "summary": ""
-        },
-        {
-          "title": "UAE financial sector gears up to handle reforms in US taxes",
-          "link": "https://www.thenationalnews.comhttps://www.thenationalnews.com/business/uae-financial-sector-gears-up-to-handle-reforms-in-us-taxes-1.306157",
           "source": "The National",
           "date": "2013-06-20T00:00:00.000Z",
           "summary": ""
@@ -173,17 +173,24 @@
       ],
       "finance": [
         {
+          "title": "Oman’s economy grows 5.1% in Q3 as oil sector expands",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd3Q1aGp0SHFtMWtsYXBtOHUxOUlScTU1VzRFT1VyUUpPUzVac3JZb0h4Zl9sN3RIWFlTY0l0VWZjbDBiMDVnTEdMX2prS013UTVJTDlpTjhjZHU3ZnVtTGVSSEJSWVFHX3djaTRBMnV3SUNVX1NLZ0FRbm8ydzhqZDJXQ1R5NGE5cW9WRWdLaTNlT08wY2ZJ?oc=5",
+          "source": "Arab News",
+          "date": "2026-12-23T09:44:10.000Z",
+          "summary": ""
+        },
+        {
+          "title": "Oman offers USD 500 million incentives to attract investment in green hydrogen sector",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRGhxb2IxUTUweHNUbWpGQUhydmZuaTFtWkIzYTJnWDJRclc3WW56SVRZclhxdWttUmtfcmt3TDNNaWNFaTd0YjN4d0JmWHgyOUdiSVAtdk5XRHQzNE1HVkRpS1JFT1dHQWR5c3lBdks4MUZ4YWhWSzFYeEJTbXJrcndaM281UEM2NmxRZzVzU2JOXzFiLUpQaWpocjdxYm9lbWJFeWw5OXF1Z0Nzd1FFbFMtMA?oc=5",
+          "source": "BioEnergy Times",
+          "date": "2026-12-23T08:19:29.000Z",
+          "summary": ""
+        },
+        {
           "title": "Oman, Pakistan commit to stronger trade and investment ties",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ0ZHTWdpQ1pVTTlScWZManNidGNXSzRIWlhUendFSW5DNzhPaTRtbGxEVEhYOG81R2RWRldJYU9FSEpBZUZfa0Y0OWZZVV85WXRjVEc3eTVnWGxEVElnVS1EMHNDa2Jid0FyYkV5eGRWblppM1BpMW94WlRsTnVUb2d3eE5FTzl4akpMVU5uZjJMYjNNNVpOOXFvbXNJUFU?oc=5",
           "source": "Muscat Daily",
           "date": "2026-12-22T19:14:44.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Oman-Japan investment fund proposed at Muscat energy forum",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd014YTdzMkZ3VlhtQ0tzLUhBUFpkQVJPZXd3UDF2QXUzRnFTUnhCUXdiYjhfUW9LNEp5dEltQ3UzZkRjdjFkcXpNQm9hcndYOGhNeV9Na1dxcW1URXVlRVNmZkVTOEw0NkVoejFKZFl1ci1NSG1UaUtnakNjSWpQa2pxN3pKb1ZBdUx6ejV2cV9KVUVlSEd1bW50UWFmRGJrdEpoa21fMzRzTE5EZGtYM05Rek1QSEpJdFHSAVpBVV95cUxOY3BwOVFUUUZEZUdjOWs4QzhwRW9lVWJxOXItM19vTlowT3p5U3BWVldGZnZyZllibjlXVkNrUF85dExDXzBCLW1WcllsbHdPQ1RRbG1JZWZtdWc?oc=5",
-          "source": "Oman Observer",
-          "date": "2026-12-22T15:44:30.000Z",
           "summary": ""
         },
         {
@@ -194,24 +201,10 @@
           "summary": ""
         },
         {
-          "title": "Oman and Pakistan Affirm Enhanced Trade, Investment, Maritime Connectivity and Logistics Cooperation",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoZ3lxRThkY2x6YWluWEtqaWtOOF9oV3F1WmFfLTRHMTJlU2ZUWDdnQlVRLU01aThzYlFqVjF0TnlJbTd4U29sTXBpVlE0dU52eWd0NU9NTk91dzQ1ekE?oc=5",
-          "source": "وكالة الأنباء العمانية (العمانية)",
-          "date": "2026-12-22T14:03:45.000Z",
-          "summary": ""
-        },
-        {
           "title": "Oman, Pakistan sign 15 agreements to boost trade, transport and investment ties",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTGRyQlFwLVRjQ05paDZnckJQMGc4d2VlVkEzNU1MMk9kWVlGRDZQbWV0ZHJrTHhQMXdRcUw5ZDlSQ2VkeUhqUl9tcUZfTlBDSExvc2ZhTU5kLXFlQ2s0MFc5NGJRaFNwc1Z6TW96QXNCOUF3TkpiU3JCdGlPUWxPNTFTakZzZWI5cm5IaTFQVGl4VXdUWjJYempvNFJLaTRQeU1hOFhWdE5mOVlnYnJrbkdMbEl2LUZmQVZNcXFwcnhXdmRZ0gHaAUFVX3lxTE5YYWdYdHFTVzdOV3I3dzdZNWtQbTJta1VhZU8waHdUcUMwb1B5SlNnZC1oZUNNZXFtQlhhbkx6SFY5cjZDWDVCMjRXekNKTktUcXVCb2QzdTRrNUFUYlh5X2IwY00za2Fvc1NFb2xwSlBWQW5kTzBWWGNnUmpiaGFxRDE5YUNFNmhCaEotXzRlVUxUZ1o2NTFMclB6WFBUb2JrSGtNeUtUYTVoSW1kVzVvQURodzNzQ1VQdk5JN095bl84UjMxM2hieVZiOEU2bUVWejdNcDFTQl9B?oc=5",
           "source": "Gulf News",
           "date": "2026-12-22T09:46:44.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Blue Planet takes its Global Circular Economy vision to Oman, supporting the Sultanate's Vision 2040",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWElQd01nR3oxbDV3X1VULWxlakJYMkR1QWh0SUowQ0d3LTRseVNWSGRwRHpTQXAxVW5ZR1JyT2VVNW1hRldwTnR6T1poN3lHaHpDaTV5SnRjQkk1MmNGa1UzaW5CX0NxMkdqem5QWDVRV3RTRFV1Q2tXUE5jVUFDdXdjUHJ2U3oyWmF1WWEyZEpWa1h5Q0plS2k0VFpnN3llbG9WYl9VdWhaTGtSbXdHakJ3Mmg1VmxPb0dJaVJRRFRibnF0eUxDQ04tV3djRzk5WmZhZHNBejEtOHhyd3BxZzRHRQ?oc=5",
-          "source": "PR Newswire Asia",
-          "date": "2026-12-22T06:22:00.000Z",
           "summary": ""
         },
         {
@@ -229,17 +222,24 @@
           "summary": ""
         },
         {
-          "title": "International Business: Oman’s inflation eases in November",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbG9NUjFpNVNoN2Q4S000Yk16T19iWDhVWXQ0M0t5M2F5M3VXckhTUnhSaWpzTDk4WmRYaWVPbmZpdWZsRi1FN1ZsY3J2dW9Rd0JkMFQyeE1zOGM1bHI2ekdxeXpTb25oa3FvYTRySU1MM2lJeExKMU5hanI5RU1IQ2luZ2ctTjZWWmlfSw?oc=5",
-          "source": "Gulf Daily News (Bahrain)",
-          "date": "2026-12-20T21:03:22.000Z",
-          "summary": ""
-        },
-        {
           "title": "Oman inflation hits 2.5% in November",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdEgyNVM4aUVuNEJXZlhNSWlZVERwekU1Slk3cl84dElpckZJX2lUM3NkRmE5MTE4OHlrUmpLRllHbmNMMzF2U3hPR0sxRHJNSG1uemJYMXNxVjJwYVhlMXdPZnVNNzI1T2NEVmlNU2hnTE1OUF9RdUJGREpNVG9SV1JTbkVUV19YY2RTM0hrRjQ5OXZVVm82SjJlSdIBWkFVX3lxTE5uRVhxUThuSDYtVTl1MzB4X0ZSRjJqNWFEcEdLUmJ4bUZaZHJlZVhfTzM2QWRzTHJ5MVc4anpJQkkwSmhESzVpa05oMmJGM1dObThMc2FiLUdjUQ?oc=5",
           "source": "Oman Observer",
           "date": "2026-12-19T16:56:12.000Z",
+          "summary": ""
+        },
+        {
+          "title": "Oman Investment Authority Attracts British Hedge Fund \"ProMeritum\"",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oRHRyRUVWU2Y3WjVtZHNTSXpMaVpoX0hWTEZzSGJ2aEFrbElHNTR6MVo3Ti1SWGdmXzZkUkFpZUVLLTMxb3BKRTlTRDdTb2RxeTBiWm5BRS1raElEdlE?oc=5",
+          "source": "وكالة الأنباء العمانية (العمانية)",
+          "date": "2026-12-16T11:13:45.000Z",
+          "summary": ""
+        },
+        {
+          "title": "Chinese entities sign deals with Oman in Middle East investment pivot",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdnNGTzNGY0VCazBXcE03NjRsZXpCMXYzM0YyMnpmSXBiQ2hEN2x3Q2VLVnZsNGRJeTdKa1pNa0FrY3p5ZEw0aDc5WWhCRGd5MUs0OTBJaEJOVldyaEM0UWE5Nm5QcE92NTlETnNhT0NxalhLRUh5UDQ3TzhNb2NxaTNfa0JrNkwyS3ZhTEJQUWUydXF0TDhLNXZzOWczc1JmczcxVmlNWkhaM3l5d0pZZUxsU190MUM0TXIwLTAtWnFHZVpraFRvT2dPTFhocnNzcjVzOUQ1Y9IB1wFBVV95cUxQWS1XVG11TGxLX1Zkb0NWNVBSRmt0RFJDVjhZRnA2aFlDQndSU3JuRWFHc0xkcVVBOHY1LU1yWjlGT1Iwd1FDdjN5VVFrNmQ5WURGLVU3WlY0bUVyb2V2Q1RydG12N2hWbEZHb3o0UlZQLTcyamgxdF9SREhMY1V5SE4tUnlEcURERWszN0NmSlBZZTlXMEhhVTZuOUNnSkpsVEpQUGdrb0JOdWVtdGpsS21MRmZLUkJibEdvb3RTdjAxQ2p2aUgwZV9naGEtLXEwRjRuYXFRaw?oc=5",
+          "source": "South China Morning Post",
+          "date": "2026-11-14T08:00:00.000Z",
           "summary": ""
         }
       ]
