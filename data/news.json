@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:32:15.425Z",
+  "updatedAt": "2026-12-24T10:33:44.476Z",
   "countries": {
     "uae": {
       "tax": [
@@ -41,6 +41,20 @@
       ],
       "finance": [
         {
+          "title": "Abu Dhabi's IRH to invest $1.25bn in energy unit of India's Essar Group",
+          "link": "https://www.thenationalnews.com/business/energy/2026/12/24/abu-dhabis-irh-to-invest-125bn-in-energy-unit-of-indias-essar-group/",
+          "source": "The National",
+          "date": "2026-12-24T07:37:47.000Z",
+          "summary": ""
+        },
+        {
+          "title": "What UAE’s latest interest rate rise means for mortgages, savings and business",
+          "link": "https://www.thenationalnews.com/business/money/2026/12/24/what-uaes-latest-interest-rate-rise-means-for-mortgages-savings-and-business/",
+          "source": "The National",
+          "date": "2026-12-24T03:00:00.000Z",
+          "summary": ""
+        },
+        {
           "title": "Dubai consolidates banks as Emirates NBD moves to take majority stake in DIB",
           "link": "https://www.thenationalnews.com/business/banking/2026/12/23/dubai-consolidates-banks-as-emirates-nbd-moves-to-take-majority-stake-in-dib/",
           "source": "The National",
@@ -69,6 +83,13 @@
           "summary": ""
         },
         {
+          "title": "UAE issues regulation allowing companies to transfer between free zones and mainland",
+          "link": "https://www.thenationalnews.com/business/economy/2026/12/21/uae-issues-regulation-allowing-companies-to-transfer-between-free-zones-and-mainland/",
+          "source": "The National",
+          "date": "2026-12-21T12:03:19.000Z",
+          "summary": ""
+        },
+        {
           "title": "Fractional property ownership in the UAE: is it worth it?",
           "link": "https://www.thenationalnews.com/business/property/2026/12/21/fractional-property-ownership-in-the-uae-is-it-worth-it/",
           "source": "The National",
@@ -87,27 +108,6 @@
           "link": "https://www.thenationalnews.com/business/saudi-arabia-s-working-week-change-widens-uae-trade-window-1.599407",
           "source": "The National",
           "date": "2013-06-25T00:00:00.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Rupee decline sparks property boom from UAE expats",
-          "link": "https://www.thenationalnews.comhttps://www.thenationalnews.com/business/rupee-decline-sparks-property-boom-from-uae-expats-1.459176",
-          "source": "The National",
-          "date": "2013-06-23T00:00:00.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Abu Dhabi's non-oil output expands as economy reduces dependence on crude",
-          "link": "https://www.thenationalnews.com/business/abu-dhabi-s-non-oil-output-expands-as-economy-reduces-dependence-on-crude-1.341637",
-          "source": "The National",
-          "date": "2013-06-20T00:00:00.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Three more bridges for Abu Dhabi’s financial free zone",
-          "link": "https://www.thenationalnews.comhttps://www.thenationalnews.com/business/three-more-bridges-for-abu-dhabis-financial-free-zone-1.312304",
-          "source": "The National",
-          "date": "2013-06-20T00:00:00.000Z",
           "summary": ""
         }
       ]
@@ -215,6 +215,13 @@
           "summary": ""
         },
         {
+          "title": "CIMC and Oman Investment Authority establish cooperation",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNl9ROHl5R0RWNlZVME9yWlZ5WjFreHVETFphc3plNWZRUGxVTmVBeFViaDZNbzBZMy1OOExQamd0djBrN1BlS1NHOTJ4bXdkUEhnRTR3eWE3aUpJQWE3YWpxRlBIZmY3WVFoSzBQRjdaZlF0cGJrNHZFTFQwZW1TSjg3M1daLW9rRzRCdy1XQTRwSVk4WmZLbjRmQVJfWGJDMW5kcVRNZS1rUQ?oc=5",
+          "source": "Seatrade Maritime News",
+          "date": "2026-11-05T08:49:56.000Z",
+          "summary": ""
+        },
+        {
           "title": "Oman Investment Authority Signs Prelim Deals with Silk Road Fund and China Merchants Bank",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaUJ5bzVKSEpiNzFjbFBTN04wenowZmhtbTlHczVuVFo5Mm81NkJ2T1kzVjJ2Sm9BQ2t0cEZocVU2SFdxVUlLVDNNQnpWZjd2UEhnLURJWVdxM2RJZVZ1V0hSWERITlRlb1l6VWJxeV9hREx2eHRNdUxSclNiRml0eFk3c0gyOWtXX0E1dDlZQks1WFIxWk5sR0kwWWxUSlRNOVp0aHRMVTNKTDFzUjFwV2g0VnNQTzVHMGpYc0t6a0JrU3ZJcElVVkV3?oc=5",
           "source": "Sovereign Wealth Fund Institute | SWFI",
@@ -233,13 +240,6 @@
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZHM3RHFmR29oS0JWN0x5aEZCZmFpUGt6V2EtdnFoZllTVmtPZkJxZndlbG9pYzEwVm5SbXIzSmE5X0pqdHRINmVBUFozcUcyYkE2cjN4dnlzaUNnMnFDdG5OQTEtMVF3eGJRaHVObHp4dG9yNzBabld3eVhGdnpZYXI0V29xNS1Xb0ZyZ3BhZW1xdDlzODdEOGJn?oc=5",
           "source": "Yahoo Finance",
           "date": "2026-10-30T07:00:00.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Major investment to drive growth and jobs across Britain as Sultan of Oman visits UK",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYkoxeHZCRHJRaVFzeGd5WGJlY3FiQ3dITlRqWHhWMFVGa3lORWs3VFdUc1VSS1JUajhtSzJDcEtFeEh6d19XdjNhVzVjSVR1Mlo0R3pBc1o0bXQ1ZThXY0RUSEdvaXBhMGt1YW1HcHp1X01ILW1vRHNyZExCMGszTFJtalNPclRjYnJuWkQxUERtNno1ZEpWMG8wU2I3SkYzTWlLTE1OdThEeTBuTV9lS3NZNTAxNmtLU0dn?oc=5",
-          "source": "GOV.UK",
-          "date": "2026-10-21T07:00:00.000Z",
           "summary": ""
         }
       ]
