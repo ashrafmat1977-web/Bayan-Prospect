@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:11:51.004Z",
+  "updatedAt": "2026-12-26T17:42:50.674Z",
   "countries": {
     "uae": {
       "tax": [
@@ -52,13 +52,6 @@
           "link": "https://www.thenationalnews.com/business/economy/2026/12/25/key-tax-changes-coming-up-in-the-uae-in-2027/",
           "source": "The National",
           "date": "2026-12-25T03:00:00.000Z",
-          "summary": ""
-        },
-        {
-          "title": "What UAE’s latest interest rate rise means for mortgages, savings and business",
-          "link": "https://www.thenationalnews.com/business/money/2026/12/24/what-uaes-latest-interest-rate-rise-means-for-mortgages-savings-and-business/",
-          "source": "The National",
-          "date": "2026-12-24T03:00:00.000Z",
           "summary": ""
         }
       ]
@@ -124,6 +117,13 @@
       ],
       "finance": [
         {
+          "title": "Foreign investors increase purchases on Muscat Stock Exchange",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMnBMLXIzTG1nOGNLdWNTT0pIaWNzTkxJVFFYWUIyeU9XVmlIcWszdGxMWkdMMlJTdVR6cDlKSVEzTkVPYVk4anRpM3Y2Z1h6X2paMmk0VXpmSmRzSndmR3FMNU82TlZOc0Fha1RaTG9FU2JNUW1lLUxRTGVBTG0yeUVIbTk2TXlHUHV0QW4ydFN5Vkw0aUhzQlNqaFVEOGdxX3JXSmd1SlBOMFRVZGd6SFlOcHDSAVpBVV95cUxPMndhRWswNE4zYk4tODc2TWp3Um1UNzhWRHJDOFdQSzAtSkc1aTN2ZTNqTEdLMDNyVmZZbTVUS21tejdZeWt2LWRVY0s5THdDcDFfXzQ4QjdPeXc?oc=5",
+          "source": "Oman Observer",
+          "date": "2026-12-26T16:57:01.000Z",
+          "summary": ""
+        },
+        {
           "title": "How strategic investment is transforming Oman’s economy",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX3k2bi1BN1RZSVZjdnVRaTVfRXFpM1VHVXZXeV8wYXRGbExtdUxZTkRmSk1qLWlyN0dXVGJkdUNpQlJsR2Fib1NCNEl3MVdzUDBjcGV3aFN4NWtydkZFRGxCZEREMkpkeXNFM1ZacWtGNmVOSUFGUjE4eU05SWwyQkpnamlRRHRxNDNHM3A2SUhkSWJIMWxVUGRoR1Vsd2lEaXBoZFBRVno5dDl5azhtdkRaanNBakU5eG1JQmU4RUhRTWw3?oc=5",
           "source": "Oxford Business Group",
@@ -184,13 +184,6 @@
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYkoxeHZCRHJRaVFzeGd5WGJlY3FiQ3dITlRqWHhWMFVGa3lORWs3VFdUc1VSS1JUajhtSzJDcEtFeEh6d19XdjNhVzVjSVR1Mlo0R3pBc1o0bXQ1ZThXY0RUSEdvaXBhMGt1YW1HcHp1X01ILW1vRHNyZExCMGszTFJtalNPclRjYnJuWkQxUERtNno1ZEpWMG8wU2I3SkYzTWlLTE1OdThEeTBuTV9lS3NZNTAxNmtLU0dn?oc=5",
           "source": "GOV.UK",
           "date": "2026-10-21T07:00:00.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Oman signs $1.4bn in investment agreements across key sectors",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcmZFRHlnVWh3MW1nQWhqMEhkdkpad25ocDE2dkNNNlRSZmNRRi1uTFhNTTZXVU9JemZTQVVYX3RIOEdlUXY0ZmNmSWs4RGVJM3lYbkVVQk1iOTFuYVZvaTZGOTQ5Q0NRMU5UVVRJTVIzWU5wV1RoWTFWa1pseV9oWkpTSEhQYVAyVTh3d3hMRTVEY0FjWTFiNHFITHpacXktc2pR?oc=5",
-          "source": "Arab News",
-          "date": "2026-10-08T07:00:00.000Z",
           "summary": ""
         }
       ]
