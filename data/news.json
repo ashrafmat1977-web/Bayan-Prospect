@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:54:26.980Z",
+  "updatedAt": "2026-12-27T13:29:10.874Z",
   "countries": {
     "uae": {
       "tax": [
@@ -40,6 +40,20 @@
         }
       ],
       "finance": [
+        {
+          "title": "UAE telecom sector sees regulatory, investment shifts in 2026",
+          "link": "https://www.khaleejtimes.com/business/uae-telecom-sector-sees-regulatory-investment-shifts-in-2026",
+          "source": "Khaleej Times",
+          "date": "2026-12-27T09:46:18.000Z",
+          "summary": "UAE telecommunications sector sees regulatory, investment shifts in 2026 broadening growth prospects"
+        },
+        {
+          "title": "UAE Property: ‘Do I need a UAE bank account to buy property in Dubai while living abroad?’",
+          "link": "https://www.thenationalnews.com/business/money/2026/12/27/uae-property-do-i-need-a-uae-bank-account-to-buy-property-in-dubai-while-living-abroad/",
+          "source": "The National",
+          "date": "2026-12-27T06:17:27.000Z",
+          "summary": ""
+        },
         {
           "title": "UAE property regulations: What changed this year?",
           "link": "https://www.thenationalnews.com/business/property/2026/12/26/uae-property-regulations-what-changed-this-year/",
@@ -117,6 +131,13 @@
       ],
       "finance": [
         {
+          "title": "Future Fund Oman Enhances Growth, Investment, Economic Diversification",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWlAtV1dKWTNDeWlOLWgyY3ZYU2VLTFUySzJVV3VUM1JFUF9Ga2JnaGFaSE9wbnA0S1I2bHFHb1VaMTFhLUF5UEt4alBTQkhoSEJmVWxoNUF3LTV5RzhOb1RNWlN2U1JWeXZUQTN3TURGbVVuby0xWDRvWVJIelNybHdhb2phNzdEMnVkbklfcF93bU5RZjZwc3hOMmpOaGQ2TFZzTE1BZy00QQ?oc=5",
+          "source": "Fana News -",
+          "date": "2026-12-27T12:33:20.000Z",
+          "summary": ""
+        },
+        {
           "title": "Foreign investors increase purchases on Muscat Stock Exchange",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMnBMLXIzTG1nOGNLdWNTT0pIaWNzTkxJVFFYWUIyeU9XVmlIcWszdGxMWkdMMlJTdVR6cDlKSVEzTkVPYVk4anRpM3Y2Z1h6X2paMmk0VXpmSmRzSndmR3FMNU82TlZOc0Fha1RaTG9FU2JNUW1lLUxRTGVBTG0yeUVIbTk2TXlHUHV0QW4ydFN5Vkw0aUhzQlNqaFVEOGdxX3JXSmd1SlBOMFRVZGd6SFlOcHDSAVpBVV95cUxPMndhRWswNE4zYk4tODc2TWp3Um1UNzhWRHJDOFdQSzAtSkc1aTN2ZTNqTEdLMDNyVmZZbTVUS21tejdZeWt2LWRVY0s5THdDcDFfXzQ4QjdPeXc?oc=5",
           "source": "Oman Observer",
@@ -177,13 +198,6 @@
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYkoxeHZCRHJRaVFzeGd5WGJlY3FiQ3dITlRqWHhWMFVGa3lORWs3VFdUc1VSS1JUajhtSzJDcEtFeEh6d19XdjNhVzVjSVR1Mlo0R3pBc1o0bXQ1ZThXY0RUSEdvaXBhMGt1YW1HcHp1X01ILW1vRHNyZExCMGszTFJtalNPclRjYnJuWkQxUERtNno1ZEpWMG8wU2I3SkYzTWlLTE1OdThEeTBuTV9lS3NZNTAxNmtLU0dn?oc=5",
           "source": "GOV.UK",
           "date": "2026-10-21T07:00:00.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Oman signs $1.4bn in investment agreements across key sectors",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcmZFRHlnVWh3MW1nQWhqMEhkdkpad25ocDE2dkNNNlRSZmNRRi1uTFhNTTZXVU9JemZTQVVYX3RIOEdlUXY0ZmNmSWs4RGVJM3lYbkVVQk1iOTFuYVZvaTZGOTQ5Q0NRMU5UVVRJTVIzWU5wV1RoWTFWa1pseV9oWkpTSEhQYVAyVTh3d3hMRTVEY0FjWTFiNHFITHpacXktc2pR?oc=5",
-          "source": "Arab News",
-          "date": "2026-10-08T07:00:00.000Z",
           "summary": ""
         }
       ]
