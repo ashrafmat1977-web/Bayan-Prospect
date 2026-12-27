@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:29:10.874Z",
+  "updatedAt": "2026-12-27T19:51:36.115Z",
   "countries": {
     "uae": {
       "tax": [
@@ -40,13 +40,6 @@
         }
       ],
       "finance": [
-        {
-          "title": "UAE telecom sector sees regulatory, investment shifts in 2026",
-          "link": "https://www.khaleejtimes.com/business/uae-telecom-sector-sees-regulatory-investment-shifts-in-2026",
-          "source": "Khaleej Times",
-          "date": "2026-12-27T09:46:18.000Z",
-          "summary": "UAE telecommunications sector sees regulatory, investment shifts in 2026 broadening growth prospects"
-        },
         {
           "title": "UAE Property: ‘Do I need a UAE bank account to buy property in Dubai while living abroad?’",
           "link": "https://www.thenationalnews.com/business/money/2026/12/27/uae-property-do-i-need-a-uae-bank-account-to-buy-property-in-dubai-while-living-abroad/",
@@ -131,10 +124,24 @@
       ],
       "finance": [
         {
-          "title": "Future Fund Oman Enhances Growth, Investment, Economic Diversification",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWlAtV1dKWTNDeWlOLWgyY3ZYU2VLTFUySzJVV3VUM1JFUF9Ga2JnaGFaSE9wbnA0S1I2bHFHb1VaMTFhLUF5UEt4alBTQkhoSEJmVWxoNUF3LTV5RzhOb1RNWlN2U1JWeXZUQTN3TURGbVVuby0xWDRvWVJIelNybHdhb2phNzdEMnVkbklfcF93bU5RZjZwc3hOMmpOaGQ2TFZzTE1BZy00QQ?oc=5",
-          "source": "Fana News -",
-          "date": "2026-12-27T12:33:20.000Z",
+          "title": "Future Fund Oman backs 186 projects worth RO1.7bn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN21vM3BSUWt1ZTZEQl9CakRaYjNCaGxjX0ttNUZzZXFVek9qLUdOYUx0elBHTWlCYUNxOVI1QVQxYnBnZGFSTkc4ZTlDUk9LWTlob01PZE5MOWIyOWtBRXMxQl82Tl9jbk1sQ2wtQlNTNmo5anEwbXRoelpvOGozckFmZTBOUXZveEFjMzd2SWx1THc?oc=5",
+          "source": "Muscat Daily",
+          "date": "2026-12-27T19:24:19.000Z",
+          "summary": ""
+        },
+        {
+          "title": "Russia-Oman Bilateral Relations, Trade & Investment: December 2026 Update",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa0F2eTFWaklodDA4MEJZbHBVQkpEVUNPX0doSWx5Vy1sa1ozOTNwdUUzUVZzcnZEcjd2WEVJQkNjbVpTRDJ1V3dsR0xKSlEyN2NOa1ZOR1pGNmVGQnZzdjVNUnlsNGhSUVcyM2VHY0FkZTJTeHUtdXZoOFlOdnR0QUZmdVJBaDdmMFdhZVFKeUpUb0JiNFhmTFdzdU50czNvSllR?oc=5",
+          "source": "russia's pivot to asia",
+          "date": "2026-12-27T14:59:58.000Z",
+          "summary": ""
+        },
+        {
+          "title": "Future Fund Oman enhances growth, investment, economic diversification",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTll6X1o2b1dYM1VpRXJVSVNDVmE3QnFJQXhobFc5MU5rRjBMVTNjSXg5UF9Fb1ZqYUV1VUs4MmFIRmZET205Nm9wcnNaTUU5am9BclBUbDdnbnBMMkd2ZUttempYMy1mNUZfUDBXNzVPazZwWGp5bENBbG9wTlE1UG1iTmZEUHNVRFZOeXUzbGU5WDJBQ2cxZktHdUVjZXRzTktDSGFLNlF3TDQ?oc=5",
+          "source": "Times of Oman",
+          "date": "2026-12-27T12:30:00.000Z",
           "summary": ""
         },
         {
@@ -184,20 +191,6 @@
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZHM3RHFmR29oS0JWN0x5aEZCZmFpUGt6V2EtdnFoZllTVmtPZkJxZndlbG9pYzEwVm5SbXIzSmE5X0pqdHRINmVBUFozcUcyYkE2cjN4dnlzaUNnMnFDdG5OQTEtMVF3eGJRaHVObHp4dG9yNzBabld3eVhGdnpZYXI0V29xNS1Xb0ZyZ3BhZW1xdDlzODdEOGJn?oc=5",
           "source": "Yahoo Finance",
           "date": "2026-10-30T07:00:00.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Oman signs $790m in investment deals across industrial zones",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUlRwQ19yS0JWNVRJUXJxM1VUQ0NRTEhmWUY1TWJTR2FEM2EwR3RlMFZoZWwzRE9pTEdXSlA3LVA0NUkydjl1OXdyLVFvQUFQMkRsdXpQbzRMVGEyN3JoRUFuUkowMFNqS0tVVUFFQzdsVExDUC00X2FjYUtLN0RyNzFWYVkxbmpQNTNQZUpYSnBnR18zd2d4UXoycU10WDQzRjZF?oc=5",
-          "source": "Arab News",
-          "date": "2026-10-28T07:00:00.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Major investment to drive growth and jobs across Britain as Sultan of Oman visits UK",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYkoxeHZCRHJRaVFzeGd5WGJlY3FiQ3dITlRqWHhWMFVGa3lORWs3VFdUc1VSS1JUajhtSzJDcEtFeEh6d19XdjNhVzVjSVR1Mlo0R3pBc1o0bXQ1ZThXY0RUSEdvaXBhMGt1YW1HcHp1X01ILW1vRHNyZExCMGszTFJtalNPclRjYnJuWkQxUERtNno1ZEpWMG8wU2I3SkYzTWlLTE1OdThEeTBuTV9lS3NZNTAxNmtLU0dn?oc=5",
-          "source": "GOV.UK",
-          "date": "2026-10-21T07:00:00.000Z",
           "summary": ""
         }
       ]
