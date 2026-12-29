@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:21:33.262Z",
+  "updatedAt": "2026-12-29T23:44:46.145Z",
   "countries": {
     "uae": {
       "tax": [
@@ -40,20 +40,6 @@
         }
       ],
       "finance": [
-        {
-          "title": "Dubai launches 5-minute online visa applications for property investors",
-          "link": "https://www.khaleejtimes.com/business/dubai-launches-5-minute-online-visa-applications-for-property-investors",
-          "source": "Khaleej Times",
-          "date": "2026-12-29T15:15:53.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Dubai tightens arbitration rules as businesses seek faster dispute resolution",
-          "link": "https://www.khaleejtimes.com/business/dubai-tightens-arbitration-rules-as-businesses-seek-faster-dispute-resolution",
-          "source": "Khaleej Times",
-          "date": "2026-12-29T13:01:26.000Z",
-          "summary": ""
-        },
         {
           "title": "UAE Central Bank cuts 2027 growth forecast to 9.4% but lifts non-oil outlook",
           "link": "https://www.thenationalnews.com/business/economy/2026/12/28/uae-central-bank-cuts-2027-growth-forecast-to-94-but-lifts-non-oil-outlook/",
@@ -106,6 +92,20 @@
         {
           "title": "Chinese investors target high-yielding, low-cost homes in Dubai",
           "link": "https://www.thenationalnews.comhttps://www.thenationalnews.com/business/chinese-investors-target-high-yielding-low-cost-homes-in-dubai-1.287661",
+          "source": "The National",
+          "date": "2013-10-09T00:00:00.000Z",
+          "summary": ""
+        },
+        {
+          "title": "In pictures: 6th Annual Global UAE Investment Forum",
+          "link": "https://www.thenationalnews.com/business/in-pictures-6th-annual-global-uae-investment-forum-1.475122",
+          "source": "The National",
+          "date": "2013-10-09T00:00:00.000Z",
+          "summary": ""
+        },
+        {
+          "title": "Khalifa Fund chief urges UAE banks to do more to help small businesses",
+          "link": "https://www.thenationalnews.com/business/khalifa-fund-chief-urges-uae-banks-to-do-more-to-help-small-businesses-1.603538",
           "source": "The National",
           "date": "2013-10-09T00:00:00.000Z",
           "summary": ""
@@ -180,13 +180,6 @@
           "summary": ""
         },
         {
-          "title": "Oman Plans USD 7.24 Billion Investment in Five Round-the-Clock RE Projects",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWF8tUm03RGwyNmZzRG9WaS1pc0wwZU0wbGhuWWhhZnlpbUVoY2NMLVBWdWlTVC1yczlxS2UzZjVvTVJERWdxT1h2c2FxRHkyZ0FEd3VZanJCd1I3cXc1WkRRRllyaVhuZU5vZk8xdW1OV21hcUtZWjdTNFUzQ0dFbE5DVFdHYnBzN1p6RTFjSWxBNnRMMDh5WVlGQ05mX2JGUU5PUmpzaVFEMEU?oc=5",
-          "source": "Energetica India Magazine",
-          "date": "2026-12-28T12:00:05.000Z",
-          "summary": ""
-        },
-        {
           "title": "Oman Investment Authority Strengthens Presence in Space Technology Sector",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2SzcwdW1Ec3hRR1RYQmhEeDQ0V01vSjkwU2UxV3kwaFBFdW5GRTJZbERvcy1xOVZFRHMwVkpMblFQU3BBWlpfV2g1bXVBTzZqa1E4alNxRHdSdjFF?oc=5",
           "source": "وكالة الأنباء العمانية (العمانية)",
@@ -240,6 +233,13 @@
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNXzE2TzVnS2xjSDQ3YTZCeEhmN0R0dXNsRW14MGFHREJ6am85aXlUY3A4b1hzallxTS1zTENvMTBlLUFuaV8zc1BOeVhiQUMyaU5ycFJxUzVvLWhvNHV6SkJHMmxnWHFoY1Zlc1c0NG5ETTF1TEZXQU5sUXR4YS1CRDZ0cmpROEtq?oc=5",
           "source": "English.gov.cn",
           "date": "2026-11-02T08:00:00.000Z",
+          "summary": ""
+        },
+        {
+          "title": "Under the patronage of H.E. President of Oman Investment Authority Muscat Maritime Resilience Forum 2026 concludes, laying the groundwork for the Muscat Maritime Resilience Framework",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZHM3RHFmR29oS0JWN0x5aEZCZmFpUGt6V2EtdnFoZllTVmtPZkJxZndlbG9pYzEwVm5SbXIzSmE5X0pqdHRINmVBUFozcUcyYkE2cjN4dnlzaUNnMnFDdG5OQTEtMVF3eGJRaHVObHp4dG9yNzBabld3eVhGdnpZYXI0V29xNS1Xb0ZyZ3BhZW1xdDlzODdEOGJn?oc=5",
+          "source": "Yahoo Finance",
+          "date": "2026-10-30T07:00:00.000Z",
           "summary": ""
         }
       ]
