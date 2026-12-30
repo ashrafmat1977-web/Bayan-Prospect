@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:05:34.112Z",
+  "updatedAt": "2026-12-30T23:41:53.246Z",
   "countries": {
     "uae": {
       "tax": [
@@ -40,20 +40,6 @@
         }
       ],
       "finance": [
-        {
-          "title": "Dubai's GDP grows 2.8% in 2026 Q3 to hit Dh251 billion",
-          "link": "https://www.khaleejtimes.com/business/dubais-gdp-grows-28-in-2026-q3-to-hit-dh251-billion",
-          "source": "Khaleej Times",
-          "date": "2026-12-30T15:09:13.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Eurasian Development Bank lists Dh168 million bond on Abu Dhabi Securities Exchange",
-          "link": "https://www.khaleejtimes.com/business/eurasian-development-bank-lists-dh168-million-bond-on-abu-dhabi-securities-exchange",
-          "source": "Khaleej Times",
-          "date": "2026-12-30T13:34:20.000Z",
-          "summary": ""
-        },
         {
           "title": "Eurasian Development Bank lists first bond on ADX in Dh168m deal",
           "link": "https://www.thenationalnews.com/business/markets/2026/12/30/eurasian-development-bank-lists-first-bond-on-adx-in-dh168m-deal/",
@@ -109,6 +95,20 @@
           "source": "The National",
           "date": "2013-11-18T00:00:00.000Z",
           "summary": ""
+        },
+        {
+          "title": "Dubai Investments in solar cladding panel joint venture",
+          "link": "https://www.thenationalnews.com/business/dubai-investments-in-solar-cladding-panel-joint-venture-1.351500",
+          "source": "The National",
+          "date": "2013-11-18T00:00:00.000Z",
+          "summary": ""
+        },
+        {
+          "title": "Dubai company’s admin solution for kindergartens and nurseries",
+          "link": "https://www.thenationalnews.com/business/dubai-company-s-admin-solution-for-kindergartens-and-nurseries-1.449472",
+          "source": "The National",
+          "date": "2013-11-18T00:00:00.000Z",
+          "summary": ""
         }
       ]
     },
@@ -118,7 +118,7 @@
           "title": "No new tax imposed on delivery services in Oman",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRkFUUERwRkY4amdhdk9ZMU1ZT2hZcmdFU2VOMjNUcklhUDBUekFZelZnNGZQTnJ4SzZWSnVRNDIyNXZxUTNTQUxtekRlc3NndFJRaE1QWTRFOFVpZWVtRDM2R2k4cXQwaDBnOXl4aENydXk1c04zNTgyUkduNXRLdEpta05XWVl5WGJQeGNaTnc?oc=5",
           "source": "Muscat Daily",
-          "date": "2026-12-30T16:39:06.000Z",
+          "date": "2026-12-30T16:39:52.000Z",
           "summary": ""
         },
         {
@@ -215,6 +215,13 @@
           "summary": ""
         },
         {
+          "title": "Oman Investment Authority Attracts British Hedge Fund \"ProMeritum\"",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oRHRyRUVWU2Y3WjVtZHNTSXpMaVpoX0hWTEZzSGJ2aEFrbElHNTR6MVo3Ti1SWGdmXzZkUkFpZUVLLTMxb3BKRTlTRDdTb2RxeTBiWm5BRS1raElEdlE?oc=5",
+          "source": "وكالة الأنباء العمانية (العمانية)",
+          "date": "2026-12-16T11:13:45.000Z",
+          "summary": ""
+        },
+        {
           "title": "OMAN INVESTMENT AUTHORITY SIGNS LARGEST-EVER INVESTMENT PACKAGE WITH CHINESE PARTNERS DURING HISTORIC STATE VISIT",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa3JMTk1Ga2ZwUnRjX1FpSGFfOXl2T25ua1dkTHU4VmxIa0JOOWJ5bjVkSHhvU2ZCY2FYSXkxcmltb2lTU2RDVjluSmJCTExZS0xrZ2hmaGt5Q0tyUWhVUXRIeVFRY3hLVHZHV2xaNXZIQkVZRFRYVlRDLWpjLThhb25Xb2FCRVo5SzdhdDlrY0hoOFVMX2EySGpvQkFaRkJOdUk4N3htUQ?oc=5",
           "source": "Yahoo Finance",
@@ -233,13 +240,6 @@
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaUJ5bzVKSEpiNzFjbFBTN04wenowZmhtbTlHczVuVFo5Mm81NkJ2T1kzVjJ2Sm9BQ2t0cEZocVU2SFdxVUlLVDNNQnpWZjd2UEhnLURJWVdxM2RJZVZ1V0hSWERITlRlb1l6VWJxeV9hREx2eHRNdUxSclNiRml0eFk3c0gyOWtXX0E1dDlZQks1WFIxWk5sR0kwWWxUSlRNOVp0aHRMVTNKTDFzUjFwV2g0VnNQTzVHMGpYc0t6a0JrU3ZJcElVVkV3?oc=5",
           "source": "Sovereign Wealth Fund Institute | SWFI",
           "date": "2026-11-04T08:00:00.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Xi stresses China, Oman partnership in energy, investment, high-tech innovation",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNXzE2TzVnS2xjSDQ3YTZCeEhmN0R0dXNsRW14MGFHREJ6am85aXlUY3A4b1hzallxTS1zTENvMTBlLUFuaV8zc1BOeVhiQUMyaU5ycFJxUzVvLWhvNHV6SkJHMmxnWHFoY1Zlc1c0NG5ETTF1TEZXQU5sUXR4YS1CRDZ0cmpROEtq?oc=5",
-          "source": "English.gov.cn",
-          "date": "2026-11-02T08:00:00.000Z",
           "summary": ""
         }
       ]
