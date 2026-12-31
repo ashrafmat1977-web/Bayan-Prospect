@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:37:47.887Z",
+  "updatedAt": "2026-12-31T17:17:32.244Z",
   "countries": {
     "uae": {
       "tax": [
@@ -41,6 +41,13 @@
       ],
       "finance": [
         {
+          "title": "UAE firms with Dh50 million revenue face e-invoicing deadline from January 1",
+          "link": "https://www.khaleejtimes.com/business/uae-firms-dh50-million-revenue-face-e-invoicing-deadline-january-1",
+          "source": "Khaleej Times",
+          "date": "2026-12-31T13:40:21.000Z",
+          "summary": ""
+        },
+        {
           "title": "Dubai's economy returns to growth in third quarter as finance and construction expand",
           "link": "https://www.thenationalnews.com/business/economy/2026/12/31/dubais-economy-returns-to-growth-in-third-quarter-as-finance-and-construction-expand/",
           "source": "The National",
@@ -55,24 +62,10 @@
           "summary": ""
         },
         {
-          "title": "UAE Gen Z faces financial reality check as first members turn 30 in 2027",
-          "link": "https://www.khaleejtimes.com/business/personal-finance/uae-gen-z-faces-financial-reality-check-as-first-members-turn-30-in-2027",
-          "source": "Khaleej Times",
-          "date": "2026-12-31T02:00:00.000Z",
-          "summary": ""
-        },
-        {
           "title": "Eurasian Development Bank lists first bond on ADX in Dh168m deal",
           "link": "https://www.thenationalnews.com/business/markets/2026/12/30/eurasian-development-bank-lists-first-bond-on-adx-in-dh168m-deal/",
           "source": "The National",
           "date": "2026-12-30T10:58:52.000Z",
-          "summary": ""
-        },
-        {
-          "title": "UAE Central Bank cuts 2027 growth forecast to 9.4% but lifts non-oil outlook",
-          "link": "https://www.thenationalnews.com/business/economy/2026/12/28/uae-central-bank-cuts-2027-growth-forecast-to-94-but-lifts-non-oil-outlook/",
-          "source": "The National",
-          "date": "2026-12-28T16:14:49.000Z",
           "summary": ""
         },
         {
@@ -108,6 +101,13 @@
           "link": "https://www.thenationalnews.comhttps://www.thenationalnews.com/business/abu-dhabi-spanish-oil-unit-cepsa-snaps-up-coastal-energy-1.287559",
           "source": "The National",
           "date": "2013-11-19T00:00:00.000Z",
+          "summary": ""
+        },
+        {
+          "title": "Central Bank’s new mortgage rules will boost risk profiles of UAE lenders and developers",
+          "link": "https://www.thenationalnews.comhttps://www.thenationalnews.com/business/central-banks-new-mortgage-rules-will-boost-risk-profiles-of-uae-lenders-and-developers-1.454739",
+          "source": "The National",
+          "date": "2013-11-18T00:00:00.000Z",
           "summary": ""
         }
       ]
@@ -173,6 +173,20 @@
       ],
       "finance": [
         {
+          "title": "Oman expands AI use in 2026 as investment plans take shape",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR2ZnOExRZXFMTmJvLTRtRm9BTHhEbURMYVZiekxuV1B5TXp3cndjRjZ2LW1iZWtJRDF6QXlGSWlHaTl2UUpPMTJQc0pTVGd2OXhRVmk1NHdnRVdhYjJFWUFoV1B0NERudHFsaVhueUlGZF9CWGo4LXVUTk9YZldTOUk0ZC1Ma2I3Y0FGUkZQNzBxVmdvTFR1TGdGUUIwQVR3WmZNQWRCM3pOdkhsN2w2ONIBWkFVX3lxTE1YZUpJMC1JZ09WNFYzZjUzcngzWjQyeDlMT1FwckF4T1hYSTQ0bUxYX0VUekpYM0dXb05CcFotajkyOFlydFlxN2I5R3h2NGF4UUhGOURaejM2dw?oc=5",
+          "source": "Oman Observer",
+          "date": "2026-12-31T17:05:52.000Z",
+          "summary": ""
+        },
+        {
+          "title": "Oman's OIA achieves 15% returns from Uzbekistan logistics investments",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcmlnYTdnWUN4WV9zVU8yOS00eC1FU1B2bTBGYVJ1YzJkOTdibkJjQVhXRzlaZG9DajgtUXdSc0llN2cyTlZJbGQ2cmwzYnVSVVJlQTFRT1B0RkUxUHlvTk81QmwzcnYxRTFaRVltZmJBeU5yLUhwcjk0VkhXXy1wYjB0cWZDNlNPd1ZKNS0yTnJBYXlveEhFbV9qcmRUTEJkYzlyNEpoc0NEVzhzRDVUT2c2VTd2RDBQVFh6QXkyQ2lNX25oQ2pjUw?oc=5",
+          "source": "Zawya",
+          "date": "2026-12-31T07:38:13.000Z",
+          "summary": ""
+        },
+        {
           "title": "Oman Investment Authority enhances its presence in Central Asia",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPak1iV3BuQ1h2YXpkOWlzaHlZeHNGX2dQTUc0UEpRbFVRYUpPSmxqRXY5SjdmQzBVcXFETG9UWkdhNkU0OC1tSHZBcHBEM2J6cFVEX1dPUVFhNmRsUU9QNVVNX0I1RmNDRFpydVkxOEJrTXpjS21CVmI0b1kwaWQtQ3YyYURwZ1FMWnhaQ3N2UkxQbmNQbWo3WTBVNHVERHBkeVdwMQ?oc=5",
           "source": "Times of Oman",
@@ -184,13 +198,6 @@
           "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPS0p5dTA3NjVVbkozOFBzQTMtcGxoZnVjRVJ3UWo0dTNyNEtTZGJPclhzcktJMmpHS1p5c00zQi1aV1dRQ3RuV05iUHdMYnd3V0ZWSjZRWVBKaFRjdm12NFFHaDQxQ3RweHFMaWM4SG9KSG1CMWYxbTBnTlBoTnRSM2RXVWtydHlTLUg1enh4M2tLbkotTE9LTDlSRW1jbjRDODVvcjh3V25CY2djTVN0SXgyNHZwWWhSXzczalA1SGtsaEtwclR5WEJYZU9nYU5KOEstWkNsSG1VMV9TVEdfRTRQUEJZM1J5aEtvdEprZ2Nvbm55MWJyTThzVFJxSVZuSTZ5MVNSRWM?oc=5",
           "source": "PR Newswire",
           "date": "2026-12-30T08:19:00.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Oman, Tatarstan explore investment, religious cooperation",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQXljWkhFZlZkakUxUW1XQnF3Z21qTVZQYVpTMWhuU05sOGpQazVMVUxLS2U4Q0FWTmNDWDJpS2Vla3kyY2JKOGlCOVJqdHY5TUU4bkpFZFItcHNfUjQydDVxTUtOdkZXajVHWlhtNkRWZmFick9nRXZNZzYwWENGYk5FcDNYdkJOZ1NqVHI3Z0RlbVpzVVNFTS1FM0tQWjFMXzN5OE0xONIBWkFVX3lxTE5CbDJMcmVQcTBJSGhWaklXTlRVMFpqX1A1dnZ1a3pXYlgzU2VDOF9VWE1FV1MwRnBpbVR6cXhzTlRnLUNZek0zR1ZyMXRNOHFxc2VQYTlWYUlDUQ?oc=5",
-          "source": "Oman Observer",
-          "date": "2026-12-28T19:51:50.000Z",
           "summary": ""
         },
         {
@@ -218,7 +225,7 @@
           "title": "Oman Investment Authority Attracts British Hedge Fund \"ProMeritum\"",
           "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oRHRyRUVWU2Y3WjVtZHNTSXpMaVpoX0hWTEZzSGJ2aEFrbElHNTR6MVo3Ti1SWGdmXzZkUkFpZUVLLTMxb3BKRTlTRDdTb2RxeTBiWm5BRS1raElEdlE?oc=5",
           "source": "وكالة الأنباء العمانية (العمانية)",
-          "date": "2026-12-16T11:13:45.000Z",
+          "date": "2026-12-16T08:00:00.000Z",
           "summary": ""
         },
         {
@@ -233,13 +240,6 @@
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNl9ROHl5R0RWNlZVME9yWlZ5WjFreHVETFphc3plNWZRUGxVTmVBeFViaDZNbzBZMy1OOExQamd0djBrN1BlS1NHOTJ4bXdkUEhnRTR3eWE3aUpJQWE3YWpxRlBIZmY3WVFoSzBQRjdaZlF0cGJrNHZFTFQwZW1TSjg3M1daLW9rRzRCdy1XQTRwSVk4WmZLbjRmQVJfWGJDMW5kcVRNZS1rUQ?oc=5",
           "source": "Seatrade Maritime News",
           "date": "2026-11-05T08:49:56.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Oman Investment Authority Signs Prelim Deals with Silk Road Fund and China Merchants Bank",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaUJ5bzVKSEpiNzFjbFBTN04wenowZmhtbTlHczVuVFo5Mm81NkJ2T1kzVjJ2Sm9BQ2t0cEZocVU2SFdxVUlLVDNNQnpWZjd2UEhnLURJWVdxM2RJZVZ1V0hSWERITlRlb1l6VWJxeV9hREx2eHRNdUxSclNiRml0eFk3c0gyOWtXX0E1dDlZQks1WFIxWk5sR0kwWWxUSlRNOVp0aHRMVTNKTDFzUjFwV2g0VnNQTzVHMGpYc0t6a0JrU3ZJcElVVkV3?oc=5",
-          "source": "Sovereign Wealth Fund Institute | SWFI",
-          "date": "2026-11-04T08:00:00.000Z",
           "summary": ""
         }
       ]
