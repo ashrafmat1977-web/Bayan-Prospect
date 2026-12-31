@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:17:32.244Z",
+  "updatedAt": "2026-12-31T23:40:50.214Z",
   "countries": {
     "uae": {
       "tax": [
@@ -40,13 +40,6 @@
         }
       ],
       "finance": [
-        {
-          "title": "UAE firms with Dh50 million revenue face e-invoicing deadline from January 1",
-          "link": "https://www.khaleejtimes.com/business/uae-firms-dh50-million-revenue-face-e-invoicing-deadline-january-1",
-          "source": "Khaleej Times",
-          "date": "2026-12-31T13:40:21.000Z",
-          "summary": ""
-        },
         {
           "title": "Dubai's economy returns to growth in third quarter as finance and construction expand",
           "link": "https://www.thenationalnews.com/business/economy/2026/12/31/dubais-economy-returns-to-growth-in-third-quarter-as-finance-and-construction-expand/",
@@ -109,6 +102,13 @@
           "source": "The National",
           "date": "2013-11-18T00:00:00.000Z",
           "summary": ""
+        },
+        {
+          "title": "Dubai Investments in solar cladding panel joint venture",
+          "link": "https://www.thenationalnews.com/business/dubai-investments-in-solar-cladding-panel-joint-venture-1.351500",
+          "source": "The National",
+          "date": "2013-11-18T00:00:00.000Z",
+          "summary": ""
         }
       ]
     },
@@ -151,7 +151,7 @@
         },
         {
           "title": "Oman Businesses Urged to Begin Fawtara Preparations Ahead of April 2027 Rollout",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOanA1RFdNMDBrazhnalFIM2FKQU5KbnF2Z0hwczdPU3ZnWlpRajJScUtyM0t5NEZ3WDJKd2NudTBfOUtQNHdkMi04NktiRExFYXN4UmZZbi1ULWtQOTdoMHVFUU1pUDlBRmVheGpfNWdpS1FtVXFRRXhXT3Azdnh2LXF0SW5vR0JFTzlidEZiUGtrX3Y3Zko3Tm1JMDF5M0hyckg4MF9UQUMxVlVyYUNUa3B1TzAtWHZnQWc?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcGU3MThic3loVXNyelhQbFNXVmx0aUpYOHNVTTF0bUZ3SFFtVkstQk1ta0pzcVc4cDg5Q2lHNW9pUFR4ZkZfbWRTYkdiXzF6QjBSOWxJU1RuSDFsaTNSSkpvWEFwR2twVklZbmJRS09kdXpvaGJvQjBWczF6cm5PdHlLNHhRU05FVV9JZDRaU2J0X1FUOXFMSTMwT01MNFdMZVQ1R1ZXekF1M3FZakZYOXhYT2Z3TzJZam9z?oc=5",
           "source": "Times of Oman",
           "date": "2026-12-17T08:00:00.000Z",
           "summary": ""
