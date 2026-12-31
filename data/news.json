@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:41:53.246Z",
+  "updatedAt": "2026-12-31T06:37:47.887Z",
   "countries": {
     "uae": {
       "tax": [
@@ -41,6 +41,27 @@
       ],
       "finance": [
         {
+          "title": "Dubai's economy returns to growth in third quarter as finance and construction expand",
+          "link": "https://www.thenationalnews.com/business/economy/2026/12/31/dubais-economy-returns-to-growth-in-third-quarter-as-finance-and-construction-expand/",
+          "source": "The National",
+          "date": "2026-12-31T03:52:34.000Z",
+          "summary": ""
+        },
+        {
+          "title": "From deepfakes to rogue AI agents: Businesses in UAE face new era of cyber threats in 2027",
+          "link": "https://www.thenationalnews.com/future/technology/2026/12/31/from-deepfakes-to-rogue-ai-agents-businesses-in-uae-face-new-era-of-cyber-threats-in-2027/",
+          "source": "The National",
+          "date": "2026-12-31T03:00:00.000Z",
+          "summary": ""
+        },
+        {
+          "title": "UAE Gen Z faces financial reality check as first members turn 30 in 2027",
+          "link": "https://www.khaleejtimes.com/business/personal-finance/uae-gen-z-faces-financial-reality-check-as-first-members-turn-30-in-2027",
+          "source": "Khaleej Times",
+          "date": "2026-12-31T02:00:00.000Z",
+          "summary": ""
+        },
+        {
           "title": "Eurasian Development Bank lists first bond on ADX in Dh168m deal",
           "link": "https://www.thenationalnews.com/business/markets/2026/12/30/eurasian-development-bank-lists-first-bond-on-adx-in-dh168m-deal/",
           "source": "The National",
@@ -76,13 +97,6 @@
           "summary": ""
         },
         {
-          "title": "Abu Dhabi Spanish oil unit Cepsa snaps up Coastal Energy",
-          "link": "https://www.thenationalnews.comhttps://www.thenationalnews.com/business/abu-dhabi-spanish-oil-unit-cepsa-snaps-up-coastal-energy-1.287559",
-          "source": "The National",
-          "date": "2013-11-19T00:00:00.000Z",
-          "summary": ""
-        },
-        {
           "title": "Abu Dhabi property demand put to the test as Gate Towers handovers begin on Reem Island",
           "link": "https://www.thenationalnews.comhttps://www.thenationalnews.com/business/abu-dhabi-property-demand-put-to-the-test-as-gate-towers-handovers-begin-on-reem-island-1.288259",
           "source": "The National",
@@ -90,24 +104,10 @@
           "summary": ""
         },
         {
-          "title": "Central Bank’s new mortgage rules will boost risk profiles of UAE lenders and developers",
-          "link": "https://www.thenationalnews.comhttps://www.thenationalnews.com/business/central-banks-new-mortgage-rules-will-boost-risk-profiles-of-uae-lenders-and-developers-1.454739",
+          "title": "Abu Dhabi Spanish oil unit Cepsa snaps up Coastal Energy",
+          "link": "https://www.thenationalnews.comhttps://www.thenationalnews.com/business/abu-dhabi-spanish-oil-unit-cepsa-snaps-up-coastal-energy-1.287559",
           "source": "The National",
-          "date": "2013-11-18T00:00:00.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Dubai Investments in solar cladding panel joint venture",
-          "link": "https://www.thenationalnews.com/business/dubai-investments-in-solar-cladding-panel-joint-venture-1.351500",
-          "source": "The National",
-          "date": "2013-11-18T00:00:00.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Dubai company’s admin solution for kindergartens and nurseries",
-          "link": "https://www.thenationalnews.com/business/dubai-company-s-admin-solution-for-kindergartens-and-nurseries-1.449472",
-          "source": "The National",
-          "date": "2013-11-18T00:00:00.000Z",
+          "date": "2013-11-19T00:00:00.000Z",
           "summary": ""
         }
       ]
