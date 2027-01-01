@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:40:50.214Z",
+  "updatedAt": "2027-01-01T07:05:30.847Z",
   "countries": {
     "uae": {
       "tax": [
@@ -40,6 +40,13 @@
         }
       ],
       "finance": [
+        {
+          "title": "UAE-Sierra Leone trade deal comes into force as bilateral trade nears $153m",
+          "link": "https://www.thenationalnews.com/business/economy/2027/01/01/uae-sierra-leone-trade-deal-comes-into-force-as-bilateral-trade-nears-153m/",
+          "source": "The National",
+          "date": "2027-01-01T06:50:05.000Z",
+          "summary": ""
+        },
         {
           "title": "Dubai's economy returns to growth in third quarter as finance and construction expand",
           "link": "https://www.thenationalnews.com/business/economy/2026/12/31/dubais-economy-returns-to-growth-in-third-quarter-as-finance-and-construction-expand/",
@@ -99,13 +106,6 @@
         {
           "title": "Central Bank’s new mortgage rules will boost risk profiles of UAE lenders and developers",
           "link": "https://www.thenationalnews.comhttps://www.thenationalnews.com/business/central-banks-new-mortgage-rules-will-boost-risk-profiles-of-uae-lenders-and-developers-1.454739",
-          "source": "The National",
-          "date": "2013-11-18T00:00:00.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Dubai Investments in solar cladding panel joint venture",
-          "link": "https://www.thenationalnews.com/business/dubai-investments-in-solar-cladding-panel-joint-venture-1.351500",
           "source": "The National",
           "date": "2013-11-18T00:00:00.000Z",
           "summary": ""
