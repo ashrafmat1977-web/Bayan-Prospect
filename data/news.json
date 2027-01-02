@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:47:31.180Z",
+  "updatedAt": "2027-01-02T06:36:54.266Z",
   "countries": {
     "uae": {
       "tax": [
@@ -59,13 +59,6 @@
           "link": "https://www.thenationalnews.com/business/economy/2026/12/31/dubais-economy-returns-to-growth-in-third-quarter-as-finance-and-construction-expand/",
           "source": "The National",
           "date": "2026-12-31T03:52:34.000Z",
-          "summary": ""
-        },
-        {
-          "title": "From deepfakes to rogue AI agents: Businesses in UAE face new era of cyber threats in 2027",
-          "link": "https://www.thenationalnews.com/future/technology/2026/12/31/from-deepfakes-to-rogue-ai-agents-businesses-in-uae-face-new-era-of-cyber-threats-in-2027/",
-          "source": "The National",
-          "date": "2026-12-31T03:00:00.000Z",
           "summary": ""
         }
       ]
